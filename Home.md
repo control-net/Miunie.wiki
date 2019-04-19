@@ -4,4 +4,4 @@
 
 ## Basic resources
 
-* What is Miunie
+* [About Miunie](https://github.com/discord-bot-tutorial/Miunie/wiki/About-Miunie)
