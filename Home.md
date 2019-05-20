@@ -5,4 +5,5 @@
 ## Basic resources
 
 * [About Miunie](https://github.com/discord-bot-tutorial/Miunie/wiki/About-Miunie)
+* [Installing Miunie](https://github.com/discord-bot-tutorial/Miunie/wiki/Getting-started-with-Miunie)
 * [How to help](https://github.com/discord-bot-tutorial/Miunie/wiki/How-to-help)
