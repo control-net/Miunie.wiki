@@ -28,3 +28,6 @@ Currently, Miunie can run on the following platforms:
 | Surface Hub       | ❌                | ✅               | ❔            |
 
 > ASP.NET implementation of Miunie is still under development.
+
+### [🔗 How to install Miunie](https://github.com/discord-bot-tutorial/Miunie/wiki/Getting-started-with-Miunie)
+### [🔗 How to deploy Miunie](https://github.com/discord-bot-tutorial/Miunie/wiki/Deploying-Miunie)
