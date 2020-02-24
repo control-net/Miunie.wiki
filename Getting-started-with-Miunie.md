@@ -21,7 +21,6 @@ For picking which IDE to use, take a look at the following table.
 |                   | Miunie.ConsoleApp | Miunie.WindowsApp | Miunie.AspNet |
 |-------------------|:-----------------:|:-----------------:|--------------:|
 | [Visual Studio **2019** (Community)](https://visualstudio.microsoft.com/downloads/)| ⭐ | ⭐ | ⭐ |
-| [Visual Studio 2017 (Community)](https://visualstudio.microsoft.com/downloads/)| ⚠ | ⚠ | ⚠ |
 | [Visual Studio Code](https://code.visualstudio.com/)                           | ✅ | ❌ | ⚠  |
 | [Rider: The Cross-Platform .NET IDE](https://www.jetbrains.com/rider/)         | ✅ | ❌ | ✅ |
 
@@ -41,7 +40,7 @@ If you would like to build the Universal Windows Platform App, include the follo
 
 ![visual studio UWP dependencies](https://i.imgur.com/kSkHclt.png)
 
-- **Ensuring .NET Core 2.2 (or higher) is installed**
+- **Ensuring .NET Core 3.1 (or higher) is installed**
 
 To make sure you have the correct version of .NET Core, open your `command promt`/`Terminal`/`Powershell` and type in the following command:
 
@@ -52,18 +51,16 @@ dotnet --list-sdks
 _Here is an example of this command's output on Windows:_
 
 ```
-2.1.602 [C:\Program Files\dotnet\sdk]
-2.2.202 [C:\Program Files\dotnet\sdk]
-3.0.100-preview3-010431 [C:\Program Files\dotnet\sdk]
+3.1.101 [C:\Program Files\dotnet\sdk]
 ```
 
-Your output will most likely differ a bit.
+Your output may differ a bit, however as-long as you have 3.1 installed then you're good to continue.
 
-If you see a version higher or equal to `2.2`, you can continue to the next step.
+If you see a version higher or equal to `3.1`, you can continue to the next step.
 
 If you don't see the right version or if you got a response similar to `Command not found`, you need to download an install the latest version of .NET Core.
 
-You can install it [here](https://dotnet.microsoft.com/).
+You can install it [here](https://dotnet.microsoft.com/download/dotnet-core).
 
 - **Getting a copy of the project**
 
