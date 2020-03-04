@@ -6,7 +6,7 @@
   <img src="https://github.com/control-net/Miunie/workflows/.NET%20Core%20and%20UWP/badge.svg" alt=".NET Core and UWP">
 </a>
 <br/>
-<a href="https://github.com/discord-bot-tutorial/Miunie/graphs/contributors">
+<a href="https://github.com/control-net/Miunie/graphs/contributors">
   <img src="https://img.shields.io/github/contributors/discord-bot-tutorial/Miunie.svg" alt="contributors">
 </a>
 <br/>
@@ -14,6 +14,6 @@
   <img src="https://img.shields.io/discord/377879473158356992.svg" alt="chat">
 </a>
 <br/>
-<a href="https://github.com/discord-bot-tutorial/Miunie/blob/master/LICENSE">
-  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="license">
+<a href="https://github.com/control-net/Miunie/blob/master/LICENSE">
+  <img src="https://img.shields.io/badge/license-GPLv3-blue.svg" alt="license">
 </a>
