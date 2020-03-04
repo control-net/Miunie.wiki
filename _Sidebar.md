@@ -2,8 +2,8 @@
   <img src="https://discordbots.org/api/widget/status/411505318124847114.svg" alt="Community-Bot" />
 </a>
 <br/>
-<a href="https://dev.azure.com/spelos/miunie/_apis/build/status/discord-bot-tutorial.Miunie?branchName=master">
-  <img src="https://dev.azure.com/spelos/miunie/_apis/build/status/discord-bot-tutorial.Miunie?branchName=master" alt="build status">
+<a href="https://github.com/control-net/Miunie/actions">
+  <img src="https://github.com/control-net/Miunie/workflows/.NET%20Core%20and%20UWP/badge.svg" alt=".NET Core and UWP">
 </a>
 <br/>
 <a href="https://github.com/discord-bot-tutorial/Miunie/graphs/contributors">
