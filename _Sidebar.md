@@ -1,19 +1,11 @@
-<a href="https://discordbots.org/bot/411505318124847114" >
-  <img src="https://discordbots.org/api/widget/status/411505318124847114.svg" alt="Community-Bot" />
-</a>
-<br/>
-<a href="https://github.com/control-net/Miunie/actions">
-  <img src="https://github.com/control-net/Miunie/workflows/.NET%20Core%20and%20UWP/badge.svg" alt=".NET Core and UWP">
-</a>
-<br/>
 <a href="https://github.com/control-net/Miunie/graphs/contributors">
-  <img src="https://img.shields.io/github/contributors/discord-bot-tutorial/Miunie.svg" alt="contributors">
+  <img src="https://img.shields.io/github/contributors/discord-bot-tutorial/Miunie.svg?style=for-the-badge" alt="contributors">
 </a>
 <br/>
 <a href="https://discord.gg/cGhEZuk">
-  <img src="https://img.shields.io/discord/377879473158356992.svg" alt="chat">
+  <img src="https://img.shields.io/discord/377879473158356992.svg?style=for-the-badge&color=7289DA" alt="Discord">
 </a>
 <br/>
 <a href="https://github.com/control-net/Miunie/blob/master/LICENSE">
-  <img src="https://img.shields.io/badge/license-GPLv3-blue.svg" alt="license">
+  <img src="https://img.shields.io/badge/license-GPLv3-blue.svg?style=for-the-badge" alt="license">
 </a>
