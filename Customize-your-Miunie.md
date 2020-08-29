@@ -16,3 +16,5 @@ So here's a couple of things planned for the next release:
 _This Update's feature set is still being finalized and may change._
 
 - **Be part of the discussion and tell us what you think would be cool, or how you could help.** 😊❤️
+
+[![badge](https://img.shields.io/badge/GitHub%20issue-Discuss-green?style=for-the-badge&logo=github)](https://github.com/control-net/Miunie/issues/312)
